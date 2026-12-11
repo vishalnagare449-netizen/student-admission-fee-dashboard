@@ -14,7 +14,7 @@ This dashboard brings these key metrics together in a single interactive report.
 
 ## Dashboard Preview
 ![Student Admission Dashboard](dashboard-preview.webp)
-![Student Admission Dashboard](assets/dashboard-preview.webp)
+
 
 ## Key Performance Indicators
 
