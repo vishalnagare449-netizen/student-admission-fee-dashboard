@@ -13,7 +13,6 @@ Educational institutes need an effective way to monitor student admissions, trac
 This dashboard brings these key metrics together in a single interactive report.
 
 ## Dashboard Preview
-
 ![Student Admission Dashboard](assets/dashboard-preview.webp)
 
 ## Key Performance Indicators
